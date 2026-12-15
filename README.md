@@ -7,7 +7,7 @@ A syllabus-aligned front-end mini project built with React and Vite.
 2. Open a terminal in this folder.
 3. Run `npm install`
 4. Run `npm run dev`
-5. Open the local URL printed by Vite.
+5. Open the local URL printed by Vite
 
 ## Included syllabus concepts
 - **HTML/CSS/JavaScript:** semantic layout, responsive styles, event handlers and browser APIs.
